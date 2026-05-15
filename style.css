@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Space+Grotesk:wght@300..700&display=swap');
+
+@layer base {
+    body {
+        @apply font-lexend
+    }
+}
+
+
+@theme {
+    --color-blue: #125CED;
+    --font-lexend: "Lexend", sans-serif;
+    --color-darkblue: #4D6699;
+    --color-gray: #E8EBF2;
+}
+
+@layer components {
+    .btn {
+        @apply bg-blue px-4 py-2.5 text-white text-[14px] font-bold rounded-md hover:cursor-pointer focus:bg-blue-800
+    }
+    .btn-secondary {
+        @apply bg-gray px-4 py-2.5 font-bold text-[14px] rounded-md hover:cursor-pointer focus:bg-gray-600
+    }
+    .auto-layout {
+        @apply w-[90%] mx-5 md:mx-20 lg:md-50
+    }
+    .paragraph {
+        @apply text-darkblue text-[14px]
+    }
+    
+    .benefit__card {
+        @apply border-gray-400 border-2 min-w-70 h-40 rounded-xl px-4 py-4
+    }
+    
+    .course__card {
+        @apply  border-gray-400 border-2 min-w-70 h-40 rounded-xl px-4 py-4
+    }
+}

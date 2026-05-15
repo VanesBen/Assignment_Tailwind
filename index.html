@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+<body>
+    <nav class="flex justify-between border-b-2 border-b-gray-400 py-4 px-10">
+        <div class="flex gap-4 items-center">
+            <img class="h-4" src="./assets/icon/logo-ic.png" alt="">
+            <h1 class="text-xl font-bold">DebiEdu</h1>
+        </div>
+        <div class="flex">
+            <ul class="gap-4 hidden md:flex md:items-center md:mr-4">
+                <li><a class="hover:text-blue" href="">Home</a></li>
+                <li><a class="hover:text-blue"  href="">Course</a></li>
+                <li><a class="hover:text-blue"  href="">About</a></li>
+                <li><a class="hover:text-blue" href="">Contact</a></li>
+            </ul>
+            <button class="btn">Sign Up</button>
+        </div>
+    </nav>
+
+    <section id="Hero" class="mb-10 bg-[url(./assets/image/bg-hero.png)] bg-cover bg-no-repeat auto-layout h-150 md:bg-center rounded-xl relative mt-5">
+        <div class="absolute top-[50%] translate-y-[-50%] text-center flex flex-col justify-center items-center gap-4 text-white md:w-full  md:left-[50%] md:translate-x-[-50%]">
+            <h1 class="font-black text-4xl">Unlock Your Potential with EduLearn</h1>
+            <p class="text-sm">Embark on a journey of knowledge and skill development with our comprehensive online courses. Learn at your own pace, anytime, anywhere.</p>
+            <button class="btn">Start Learning</button>
+        </div>
+    </section>
+
+    <section id="benefit" class="mb-10 ml-5 md:mx-20 lg:md-50 flex flex-col justify-center gap-3">
+        <h1 class="font-black text-2xl">Why Choose EduLearn?</h1>
+        <P class="text-[14px]">Our platform is designed to provide a seamless and effective learning experience, ensuring you gain the skills you need to succeed.</P>
+        <div class="flex gap-5">
+            <div class="border-gray-400 border-2 min-w-70 h-40 rounded-xl px-4 py-4">
+                <img src="./assets/icon/book-ic.png" alt="course">
+                <h2 class="text-[18px] font-bold">Online Material</h2>
+                <p class="paragraph">Access a vast library of high-quality learning materials, including videos, articles, and interactive content.</p>
+            </div>
+            <div class="border-gray-400 border-2 min-w-70 h-40 rounded-xl px-4 py-4">
+                <img src="./assets/icon/quiz-ic.png" alt="course">
+                <h2 class="text-[18px] font-bold">Quizzes & Assignments</h2>
+                <p class="paragraph">Test your knowledge and reinforce your learning with engaging quizzes and practical assignments.</p>
+            </div>
+            <div class="border-gray-400 border-2 min-w-70 h-40 rounded-xl px-4 py-4">
+                <img src="./assets/icon/certificate-ic.png" alt="course">
+                <h2 class="text-[18px] font-bold">Certificates</h2>
+                <p class="paragraph">Earn certificates upon completion of courses, showcasing your achievements and enhancing your credentials.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="course" class="mb-10 ml-5 md:mx-20 lg:md-50 flex flex-col justify-center gap-3">
+        <h2 class="font-bold text-xl">Featured Courses</h2>
+        <div class="flex gap-5">
+            <div class= "min-w-70 flex flex-col justify-center md:w-200">
+                <img class="" src="./assets/image/course-img-1.png" alt="">
+                <h3 class="font-semibold text-lg">Web Development Fundamentals</h3>
+                <p class="paragraph w-74">Learn the basics of HTML, CSS, and JavaScript to build your first website.</p>
+            </div>
+            <div class="min-w-70 flex flex-col justify-center md:w-200">
+                <img src="./assets/image/course-img-2.png" alt="">
+                <h3 class="font-semibold text-lg">Advanced JavaScript Techniques</h3>
+                <p class="paragraph w-74">Dive deep into JavaScript concepts like asynchronous programming, closures, and ES6 features.</p>
+            </div>
+            <div class="min-w-70 flex flex-col justify-center md:w-200">
+                <img class="" src="./assets/image/course-img-3.png" alt="">
+                <h3 class="font-semibold text-lg">Responsive Design Mastery</h3>
+                <p class="paragraph w-74">Master the art of creating websites that adapt to different screen sizes and devices.</p>
+            </div>
+        </div>
+        <button class="btn-secondary mx-auto">View All Courses</button>
+    </section>
+
+    <footer id="footer" class="grid grid-cols-3 justify-center text-center text-sm text-darkblue mb-10">
+        <div class="col-span-3 mb-5">
+            <ul class="flex justify-center gap-10 md:gap-40 lg:gap-100">
+                <li><a href="">Privacy Policy</a></li>
+                <li><a href="">Terms of Service</a></li>
+                <li><a href="">Contact Us</a></li>
+            </ul>
+        </div>
+        <p class="col-span-3">© 2026 DibiEdu. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
